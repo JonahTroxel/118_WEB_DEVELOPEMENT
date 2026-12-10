@@ -154,7 +154,9 @@ function showResults() {
     const scoreLabel = isReview ? "Review score: " : "Your score: ";
     scoreTextEl.textContent =
     scoreLabel + score + " out of " + shuffledQuestions.length + " in " + modeName + " mode.";
-
+    if (score === shuffledQuestions.length) {
+    scoreTextEl.textContent += " Perfect score!";
+    }
     if (originalQuestionCount >= minimumQuestionsForReview && missedQuestions.length > 0) {
         reviewBtn.classList.remove("hidden");
     } else {
