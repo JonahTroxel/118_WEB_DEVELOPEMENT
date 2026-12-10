@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web basics quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Web Basics Quiz</h1>
+    </header>
+
+    <main>
+        <!-- Screen 1: Start -->
+        <section id="start-screen" class="card">
+            <label for="difficulty">Choose a difficulty:</label>
+            <select id="difficulty">
+                <option value="easy">Easy</option>
+                <option value="normal" selected>Normal</option>
+                <option value="hard">Hard</option>
+                <option value="superhard">Super hard</option>
+            </select>
+
+            <h2>Test what you know</h2>
+            <p>Answer <span id="question-count"></span> questions about this quiz's own code</p>
+            <button id="start-btn">Start Quiz</button>
+        </section>
+
+        <!-- Screen 2: Questions -->
+        <section id="quiz-screen" class="card hidden">
+            <p id="progress"></p>
+            <progress id="progress-bar" value="0" max="1" aria-label="Quiz progress"></progress>
+            <h2 id="question"></h2>
+            <div id="answers"></div>
+            <p id="feedback"></p>
+            <p id="explanation"></p>
+            <button id="next-btn" class="hidden">Next Question</button>
+        </section>
+
+        <!-- Screen 3: Results -->
+        <section id="result-screen" class="card hidden">
+            <h2>Quiz Completed</h2>
+            <p id="score-text"></p>
+            <button id="review-btn" class="hidden">Retry missed questions</button>
+            <button id="restart-btn">Try again</button>
+        </section>
+    </main>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

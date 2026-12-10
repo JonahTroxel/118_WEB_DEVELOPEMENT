@@ -1,0 +1,36 @@
+:root {
+    --main-color: #ca0e0e;
+    --content-color: #f4eeee;
+    --header-color: #fff7f7;
+    --text-color: #000000;
+    --content-padding: 20px;
+    --header-padding: 20px;
+}
+
+.site-header {
+    background-color: var(--header-color);
+    padding: var(--header-padding);
+}
+
+.content {
+    background-color: var(--content-color);
+    padding: var(--content-padding);
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--main-color);
+    
+}
+h1 {
+    color: var(--text-color);
+    
+}
+p {
+    color: var(--text-color);
+    max-width: 520px;
+    line-height: 1.5;
+}
+a{
+    color: var(--text-color);
+}
+
