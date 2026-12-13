@@ -1,0 +1,264 @@
+:root {
+    --main-color: #EAF2F8;
+    --content-color: #FFFFFF;
+    --header-color: #DCEAF3;
+    --text-color: #1F2937;
+    --muted-color: #526170;
+    --accent-color: #075985;
+    --success-color: #166534;
+    --error-color: #B91C1C;
+    --content-padding: 24px;
+    --header-padding: 24px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--main-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.site-header {
+    background-color: var(--header-color);
+    padding: var(--header-padding) max(var(--header-padding), calc((100% - 960px) / 2));
+}
+
+.site-header h1 {
+    margin: 0 0 8px;
+}
+
+.site-header p {
+    margin: 0;
+    max-width: 620px;
+}
+
+.eyebrow {
+    margin-bottom: 8px !important;
+    color: var(--accent-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.site-nav {
+    display: flex;
+    gap: 20px;
+    padding: 14px max(var(--header-padding), calc((100% - 960px) / 2));
+    background-color: #C9DDEB;
+}
+
+.site-nav a {
+    color: var(--accent-color);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+    text-decoration: underline;
+}
+
+.site-nav a[aria-current="page"] {
+    color: var(--text-color);
+}
+
+.content {
+    display: grid;
+    gap: 20px;
+    width: min(100% - 32px, 960px);
+    margin: 28px auto;
+}
+
+.task-panel,
+.info-card {
+    padding: var(--content-padding);
+    border: 1px solid #D5E0E8;
+    border-radius: 12px;
+    background-color: var(--content-color);
+    box-shadow: 0 3px 12px rgb(31 41 55 / 6%);
+}
+
+.task-panel h2,
+.info-card h2 {
+    margin-top: 0;
+}
+
+.task-entry {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+input,
+button {
+    font: inherit;
+}
+
+input {
+    min-width: 0;
+    flex: 1;
+    padding: 11px 12px;
+    border: 1px solid #9AABB9;
+    border-radius: 6px;
+}
+
+input:focus-visible,
+button:focus-visible {
+    outline: 3px solid #7DD3FC;
+    outline-offset: 2px;
+}
+
+button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    background-color: var(--accent-color);
+    color: #FFFFFF;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+button:hover:not(:disabled) {
+    background-color: #06466A;
+}
+
+button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.status-message {
+    min-height: 1.5em;
+    margin: 14px 0 0;
+    color: var(--muted-color);
+}
+
+.status-message[data-state="success"] {
+    color: var(--success-color);
+}
+
+.status-message[data-state="error"] {
+    color: var(--error-color);
+}
+
+.list-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.list-heading h2 {
+    margin-bottom: 0;
+}
+
+.task-count {
+    margin: 4px 0 0;
+    color: var(--muted-color);
+}
+
+.task-list {
+    display: grid;
+    gap: 10px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px;
+    border: 1px solid #D5E0E8;
+    border-radius: 8px;
+    background-color: #F8FAFC;
+}
+
+.task-text {
+    overflow-wrap: anywhere;
+}
+
+.task-item.is-complete .task-text {
+    color: var(--muted-color);
+    text-decoration: line-through;
+}
+
+.task-actions {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.button {
+    padding: 8px 11px;
+    font-size: 0.9rem;
+}
+
+.button-secondary {
+    background-color: #475569;
+}
+
+.button-secondary:hover:not(:disabled) {
+    background-color: #334155;
+}
+
+.button-danger {
+    background-color: #B91C1C;
+}
+
+.button-danger:hover:not(:disabled) {
+    background-color: #991B1B;
+}
+
+.empty-message {
+    margin-bottom: 0;
+    color: var(--muted-color);
+}
+
+.steps-list {
+    padding-left: 24px;
+}
+
+.steps-list li + li {
+    margin-top: 8px;
+}
+
+.reflection-card {
+    border-left: 5px solid var(--accent-color);
+}
+
+.site-footer {
+    width: min(100% - 32px, 960px);
+    margin: 0 auto;
+    padding: 0 0 24px;
+    color: var(--muted-color);
+}
+
+@media (max-width: 620px) {
+    :root {
+        --content-padding: 18px;
+        --header-padding: 18px;
+    }
+
+    .site-nav {
+        flex-wrap: wrap;
+        gap: 10px 18px;
+    }
+
+    .task-entry,
+    .task-item {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .task-actions button {
+        flex: 1;
+    }
+}

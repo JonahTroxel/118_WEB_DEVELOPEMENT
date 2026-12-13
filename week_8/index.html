@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Task Manager</title>
+        <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <header class="site-header">
+            <p class="eyebrow"></p>
+            <h1>Task Manager</h1>
+            <p>Plan a task, then watch the app respond as it loads, saves, and updates.</p>
+        </header>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Tasks</a>
+            <a href="topic.html">How it works</a>
+            <a href="about.html">About &amp; reflection</a>
+        </nav>
+
+        <main class="content">
+            <section class="task-panel" aria-labelledby="add-task-heading">
+                <h2 id="add-task-heading">Add a task</h2>
+                <form id="task-form">
+                    <label for="task-input">What needs to get done?</label>
+                    <div class="task-entry">
+                        <input
+                            id="task-input"
+                            name="task"
+                            type="text"
+                            maxlength="120"
+                            placeholder="e.g. Finish my web assignment"
+                            required
+                        >
+                        <button id="add-task-button" type="submit">Add task</button>
+                    </div>
+                </form>
+                <p id="status-message" class="status-message" role="status" aria-live="polite">
+                    Loading your tasks…
+                </p>
+            </section>
+
+            <section class="task-panel task-list-panel" aria-labelledby="task-list-heading">
+                <div class="list-heading">
+                    <div>
+                        <h2 id="task-list-heading">Your tasks</h2>
+                        <p id="task-count" class="task-count">Loading…</p>
+                    </div>
+                </div>
+                <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+                <p id="empty-message" class="empty-message" hidden>
+                    No tasks yet. Add one above to get started.
+                </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Tasks are saved in this browser on this device.</p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>How It Works | Task Manager</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header class="site-header">
+            <p class="eyebrow"></p>
+            <h1>How it works</h1>
+            <p>The task manager makes waiting and completion visible.</p>
+        </header>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Tasks</a>
+            <a href="topic.html" aria-current="page">How it works</a>
+            <a href="about.html">About &amp; reflection</a>
+        </nav>
+
+        <main class="content">
+            <section class="info-card">
+                <h2>What happens over time</h2>
+                <ol class="steps-list">
+                    <li>The page briefly shows a loading message while it reads saved tasks.</li>
+                    <li>Adding a task shows “Saving…” before the task appears.</li>
+                    <li>Completing, reopening, or removing a task shows an update message first.</li>
+                </ol>
+                <p>
+                    These short delays use <code>setTimeout()</code> to simulate work that
+                    may take time, such as waiting for a response from a server. The
+                    browser stores this demo’s tasks locally.
+                </p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Week 8 — Asynchronous Behavior</p>
+        </footer>
+    </body>
+</html>

@@ -8,7 +8,7 @@ let missedQuestions = [];
 let originalQuestionCount = 0;
 let isReview = false;
 
-const minimumQuestionsForReview = 6;
+const minimumQuestionsForReview = 12;
 const startScreen = document.getElementById("start-screen");
 const quizScreen = document.getElementById("quiz-screen");
 const resultsScreen = document.getElementById("result-screen");
